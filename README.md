@@ -1,0 +1,1 @@
+A neural network built with Python and PyTorch that classifies audio files as short, medium, or long based on their duration. Uses Librosa for audio processing and Matplotlib to visualize training performance. Includes data preprocessing, model training, accuracy evaluation, and predictions on new audio files.
